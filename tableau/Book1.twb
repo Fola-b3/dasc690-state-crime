@@ -1,0 +1,3180 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1116.2056                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='2a32418b085809e5f53db847f188ef076da7289bb35ef729ba6a92981f68cca6' _.fcp.WorkbookFingerprinting.true...creator-author-id='2a32418b085809e5f53db847f188ef076da7289bb35ef729ba6a92981f68cca6' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='2a32418b085809e5f53db847f188ef076da7289bb35ef729ba6a92981f68cca6' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='2a32418b085809e5f53db847f188ef076da7289bb35ef729ba6a92981f68cca6' original-version='18.1' source-build='2026.3.1 (20263.26.1116.2056)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <PatternedLineMarks />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Crime panel' inline='true' name='federated.0ernnsx045c2k31bvd2yw1tsqg8n' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='tableau_panel' name='textscan.0g4y1ym04761tf119bz3p0r0ocqd'>
+            <connection class='textscan' directory='/Users/folab/Desktop/dasc690-project-python-scripts/output/tableau' filename='tableau_panel.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='textscan.0g4y1ym04761tf119bz3p0r0ocqd' name='tableau_panel.csv' table='[tableau_panel#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='state' ordinal='0' />
+              <column datatype='string' name='state_name' ordinal='1' />
+              <column datatype='string' name='region' ordinal='2' />
+              <column datatype='string' name='analysis_set' ordinal='3' />
+              <column datatype='integer' name='is_dc' ordinal='4' />
+              <column datatype='integer' name='year' ordinal='5' />
+              <column datatype='integer' name='population' ordinal='6' />
+              <column datatype='string' name='source' ordinal='7' />
+              <column datatype='string' name='group_label' ordinal='8' />
+              <column datatype='integer' name='treated_ever' ordinal='9' />
+              <column datatype='real' name='treat_year' ordinal='10' />
+              <column datatype='real' name='cohort' ordinal='11' />
+              <column datatype='integer' name='post' ordinal='12' />
+              <column datatype='real' name='event_time' ordinal='13' />
+              <column datatype='string' name='three_strikes_type' ordinal='14' />
+              <column datatype='real' name='murder_rate' ordinal='15' />
+              <column datatype='real' name='robbery_rate' ordinal='16' />
+              <column datatype='real' name='aggravated_assault_rate' ordinal='17' />
+              <column datatype='real' name='violent_ex_rape_rate' ordinal='18' />
+              <column datatype='real' name='rape_rate_legacy' ordinal='19' />
+              <column datatype='real' name='rape_rate_revised' ordinal='20' />
+              <column datatype='real' name='violent_legacy_rate' ordinal='21' />
+              <column datatype='real' name='violent_reported_rate' ordinal='22' />
+              <column datatype='string' name='rape_definition_in_reported_total' ordinal='23' />
+              <column datatype='real' name='property_rate' ordinal='24' />
+              <column datatype='real' name='prison_rate_vera' ordinal='25' />
+              <column datatype='real' name='unemployment_rate' ordinal='26' />
+              <column datatype='real' name='income_per_capita' ordinal='27' />
+              <column datatype='integer' name='flag_nibrs_2021_on' ordinal='28' />
+              <column datatype='integer' name='flag_covid_2020_21' ordinal='29' />
+              <column datatype='integer' name='flag_limited_data_2025' ordinal='30' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0g4y1ym04761tf119bz3p0r0ocqd' name='tableau_rankings.csv' table='[tableau_rankings#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='state' ordinal='0' />
+              <column datatype='real' name='mean_violent_reported_rate' ordinal='1' />
+              <column datatype='real' name='mean_violent_ex_rape_rate' ordinal='2' />
+              <column datatype='integer' name='years' ordinal='3' />
+              <column datatype='string' name='window' ordinal='4' />
+              <column datatype='integer' name='is_dc' ordinal='5' />
+              <column datatype='real' name='rank_highest' ordinal='6' />
+              <column datatype='real' name='rank_safest' ordinal='7' />
+              <column datatype='string' name='bucket' ordinal='8' />
+              <column datatype='string' name='state_name' ordinal='9' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[aggravated_assault_rate]' value='[tableau_panel.csv].[aggravated_assault_rate]' />
+          <map key='[analysis_set]' value='[tableau_panel.csv].[analysis_set]' />
+          <map key='[bucket]' value='[tableau_rankings.csv].[bucket]' />
+          <map key='[cohort]' value='[tableau_panel.csv].[cohort]' />
+          <map key='[event_time]' value='[tableau_panel.csv].[event_time]' />
+          <map key='[flag_covid_2020_21]' value='[tableau_panel.csv].[flag_covid_2020_21]' />
+          <map key='[flag_limited_data_2025]' value='[tableau_panel.csv].[flag_limited_data_2025]' />
+          <map key='[flag_nibrs_2021_on]' value='[tableau_panel.csv].[flag_nibrs_2021_on]' />
+          <map key='[group_label]' value='[tableau_panel.csv].[group_label]' />
+          <map key='[income_per_capita]' value='[tableau_panel.csv].[income_per_capita]' />
+          <map key='[is_dc (tableau_rankings.csv)]' value='[tableau_rankings.csv].[is_dc]' />
+          <map key='[is_dc]' value='[tableau_panel.csv].[is_dc]' />
+          <map key='[mean_violent_ex_rape_rate]' value='[tableau_rankings.csv].[mean_violent_ex_rape_rate]' />
+          <map key='[mean_violent_reported_rate]' value='[tableau_rankings.csv].[mean_violent_reported_rate]' />
+          <map key='[murder_rate]' value='[tableau_panel.csv].[murder_rate]' />
+          <map key='[population]' value='[tableau_panel.csv].[population]' />
+          <map key='[post]' value='[tableau_panel.csv].[post]' />
+          <map key='[prison_rate_vera]' value='[tableau_panel.csv].[prison_rate_vera]' />
+          <map key='[property_rate]' value='[tableau_panel.csv].[property_rate]' />
+          <map key='[rank_highest]' value='[tableau_rankings.csv].[rank_highest]' />
+          <map key='[rank_safest]' value='[tableau_rankings.csv].[rank_safest]' />
+          <map key='[rape_definition_in_reported_total]' value='[tableau_panel.csv].[rape_definition_in_reported_total]' />
+          <map key='[rape_rate_legacy]' value='[tableau_panel.csv].[rape_rate_legacy]' />
+          <map key='[rape_rate_revised]' value='[tableau_panel.csv].[rape_rate_revised]' />
+          <map key='[region]' value='[tableau_panel.csv].[region]' />
+          <map key='[robbery_rate]' value='[tableau_panel.csv].[robbery_rate]' />
+          <map key='[source]' value='[tableau_panel.csv].[source]' />
+          <map key='[state (tableau_rankings.csv)]' value='[tableau_rankings.csv].[state]' />
+          <map key='[state]' value='[tableau_panel.csv].[state]' />
+          <map key='[state_name (tableau_rankings.csv)]' value='[tableau_rankings.csv].[state_name]' />
+          <map key='[state_name]' value='[tableau_panel.csv].[state_name]' />
+          <map key='[three_strikes_type]' value='[tableau_panel.csv].[three_strikes_type]' />
+          <map key='[treat_year]' value='[tableau_panel.csv].[treat_year]' />
+          <map key='[treated_ever]' value='[tableau_panel.csv].[treated_ever]' />
+          <map key='[unemployment_rate]' value='[tableau_panel.csv].[unemployment_rate]' />
+          <map key='[violent_ex_rape_rate]' value='[tableau_panel.csv].[violent_ex_rape_rate]' />
+          <map key='[violent_legacy_rate]' value='[tableau_panel.csv].[violent_legacy_rate]' />
+          <map key='[violent_reported_rate]' value='[tableau_panel.csv].[violent_reported_rate]' />
+          <map key='[window]' value='[tableau_rankings.csv].[window]' />
+          <map key='[year]' value='[tableau_panel.csv].[year]' />
+          <map key='[years]' value='[tableau_rankings.csv].[years]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state_name]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>state_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[region]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>region</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>analysis_set</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[analysis_set]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>analysis_set</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_dc</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[is_dc]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>is_dc</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>population</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[population]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>population</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>source</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[source]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>source</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>group_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[group_label]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>group_label</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>treated_ever</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[treated_ever]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>treated_ever</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>treat_year</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[treat_year]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>treat_year</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cohort</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[cohort]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>cohort</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>post</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[post]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>post</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>event_time</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[event_time]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>event_time</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>three_strikes_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[three_strikes_type]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>three_strikes_type</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>murder_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[murder_rate]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>murder_rate</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>robbery_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[robbery_rate]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>robbery_rate</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>aggravated_assault_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[aggravated_assault_rate]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>aggravated_assault_rate</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>violent_ex_rape_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[violent_ex_rape_rate]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>violent_ex_rape_rate</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rape_rate_legacy</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rape_rate_legacy]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>rape_rate_legacy</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rape_rate_revised</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rape_rate_revised]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>rape_rate_revised</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>violent_legacy_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[violent_legacy_rate]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>violent_legacy_rate</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>violent_reported_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[violent_reported_rate]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>violent_reported_rate</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rape_definition_in_reported_total</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[rape_definition_in_reported_total]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>rape_definition_in_reported_total</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>property_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[property_rate]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>property_rate</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>prison_rate_vera</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[prison_rate_vera]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>prison_rate_vera</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unemployment_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[unemployment_rate]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>unemployment_rate</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>income_per_capita</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[income_per_capita]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>income_per_capita</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>flag_nibrs_2021_on</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[flag_nibrs_2021_on]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>flag_nibrs_2021_on</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>flag_covid_2020_21</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[flag_covid_2020_21]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>flag_covid_2020_21</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>flag_limited_data_2025</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[flag_limited_data_2025]</local-name>
+            <parent-name>[tableau_panel.csv]</parent-name>
+            <remote-alias>flag_limited_data_2025</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state (tableau_rankings.csv)]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mean_violent_reported_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_violent_reported_rate]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>mean_violent_reported_rate</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mean_violent_ex_rape_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[mean_violent_ex_rape_rate]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>mean_violent_ex_rape_rate</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>years</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[years]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>years</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>window</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[window]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>window</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_dc</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[is_dc (tableau_rankings.csv)]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>is_dc</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rank_highest</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rank_highest]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>rank_highest</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rank_safest</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rank_safest]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>rank_safest</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bucket</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[bucket]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>bucket</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state_name (tableau_rankings.csv)]</local-name>
+            <parent-name>[tableau_rankings.csv]</parent-name>
+            <remote-alias>state_name</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='tableau_panel.csv' datatype='table' name='[__tableau_internal_object_id__].[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]' role='measure' type='quantitative' />
+      <column caption='tableau_rankings.csv' datatype='table' name='[__tableau_internal_object_id__].[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]' role='measure' type='quantitative' />
+      <column caption='Aggravated Assault Rate' datatype='real' name='[aggravated_assault_rate]' role='measure' type='quantitative' />
+      <column caption='Analysis Set' datatype='string' name='[analysis_set]' role='dimension' type='nominal' />
+      <column caption='Bucket' datatype='string' name='[bucket]' role='dimension' type='nominal' />
+      <column caption='Cohort' datatype='real' name='[cohort]' role='measure' type='quantitative' />
+      <column caption='Event Time' datatype='real' name='[event_time]' role='measure' type='quantitative' />
+      <column caption='Flag Covid 2020 21' datatype='integer' name='[flag_covid_2020_21]' role='measure' type='quantitative' />
+      <column caption='Flag Limited Data 2025' datatype='integer' name='[flag_limited_data_2025]' role='measure' type='quantitative' />
+      <column caption='Flag Nibrs 2021 On' datatype='integer' name='[flag_nibrs_2021_on]' role='measure' type='quantitative' />
+      <column caption='Group Label' datatype='string' name='[group_label]' role='dimension' type='nominal' />
+      <column caption='Income Per Capita' datatype='real' name='[income_per_capita]' role='measure' type='quantitative' />
+      <column caption='Is Dc (Tableau Rankings.Csv)' datatype='integer' name='[is_dc (tableau_rankings.csv)]' role='measure' type='quantitative' />
+      <column caption='Is Dc' datatype='integer' name='[is_dc]' role='measure' type='quantitative' />
+      <column caption='Mean Violent Ex Rape Rate' datatype='real' name='[mean_violent_ex_rape_rate]' role='measure' type='quantitative' />
+      <column caption='Mean Violent Reported Rate' datatype='real' name='[mean_violent_reported_rate]' role='measure' type='quantitative' />
+      <column caption='Murder Rate' datatype='real' name='[murder_rate]' role='measure' type='quantitative' />
+      <column caption='Population' datatype='integer' name='[population]' role='measure' type='quantitative' />
+      <column caption='Post' datatype='integer' name='[post]' role='measure' type='quantitative' />
+      <column caption='Prison Rate Vera' datatype='real' name='[prison_rate_vera]' role='measure' type='quantitative' />
+      <column caption='Property Rate' datatype='real' name='[property_rate]' role='measure' type='quantitative' />
+      <column caption='Rank Highest' datatype='real' name='[rank_highest]' role='measure' type='quantitative' />
+      <column caption='Rank Safest' datatype='real' name='[rank_safest]' role='measure' type='quantitative' />
+      <column caption='Rape Definition In Reported Total' datatype='string' name='[rape_definition_in_reported_total]' role='dimension' type='nominal' />
+      <column caption='Rape Rate Legacy' datatype='real' name='[rape_rate_legacy]' role='measure' type='quantitative' />
+      <column caption='Rape Rate Revised' datatype='real' name='[rape_rate_revised]' role='measure' type='quantitative' />
+      <column caption='Region' datatype='string' name='[region]' role='dimension' type='nominal' />
+      <column caption='Robbery Rate' datatype='real' name='[robbery_rate]' role='measure' type='quantitative' />
+      <column caption='Source' datatype='string' name='[source]' role='dimension' type='nominal' />
+      <column caption='State (Tableau Rankings.Csv)' datatype='string' name='[state (tableau_rankings.csv)]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='State Name (Tableau Rankings.Csv)' datatype='string' name='[state_name (tableau_rankings.csv)]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='State Name' datatype='string' name='[state_name]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Three Strikes Type' datatype='string' name='[three_strikes_type]' role='dimension' type='nominal' />
+      <column caption='Treat Year' datatype='real' name='[treat_year]' role='dimension' type='quantitative' />
+      <column caption='Treated Ever' datatype='integer' name='[treated_ever]' role='measure' type='quantitative' />
+      <column caption='Unemployment Rate' datatype='real' name='[unemployment_rate]' role='measure' type='quantitative' />
+      <column caption='Violent Ex Rape Rate' datatype='real' name='[violent_ex_rape_rate]' role='measure' type='quantitative' />
+      <column caption='Violent Legacy Rate' datatype='real' name='[violent_legacy_rate]' role='measure' type='quantitative' />
+      <column caption='Violent Reported Rate' datatype='real' name='[violent_reported_rate]' role='measure' type='quantitative' />
+      <column caption='Window' datatype='string' name='[window]' role='dimension' type='nominal' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column caption='Years' datatype='integer' name='[years]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/6t/tz1hb17s42542ld_d42yk9d80000gn/T/tableau-temp/#TableauTemp_13ymn9f1s4owzl1dv70dm0wirrqr.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/23/2026 06:36:46 PM' username='tableau_internal_user'>
+          <relation type='collection'>
+            <relation name='tableau_panel.csv_A7D151D575A64959A3A3943F8D059803' table='[Extract].[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]' type='table' />
+            <relation name='tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54' table='[Extract].[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]' type='table' />
+          </relation>
+          <cols>
+            <map key='[aggravated_assault_rate]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[aggravated_assault_rate]' />
+            <map key='[analysis_set]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[analysis_set]' />
+            <map key='[bucket]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[bucket]' />
+            <map key='[cohort]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[cohort]' />
+            <map key='[event_time]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[event_time]' />
+            <map key='[flag_covid_2020_21]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[flag_covid_2020_21]' />
+            <map key='[flag_limited_data_2025]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[flag_limited_data_2025]' />
+            <map key='[flag_nibrs_2021_on]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[flag_nibrs_2021_on]' />
+            <map key='[group_label]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[group_label]' />
+            <map key='[income_per_capita]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[income_per_capita]' />
+            <map key='[is_dc (tableau_rankings.csv)]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[is_dc]' />
+            <map key='[is_dc]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[is_dc]' />
+            <map key='[mean_violent_ex_rape_rate]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[mean_violent_ex_rape_rate]' />
+            <map key='[mean_violent_reported_rate]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[mean_violent_reported_rate]' />
+            <map key='[murder_rate]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[murder_rate]' />
+            <map key='[population]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[population]' />
+            <map key='[post]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[post]' />
+            <map key='[prison_rate_vera]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[prison_rate_vera]' />
+            <map key='[property_rate]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[property_rate]' />
+            <map key='[rank_highest]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[rank_highest]' />
+            <map key='[rank_safest]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[rank_safest]' />
+            <map key='[rape_definition_in_reported_total]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[rape_definition_in_reported_total]' />
+            <map key='[rape_rate_legacy]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[rape_rate_legacy]' />
+            <map key='[rape_rate_revised]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[rape_rate_revised]' />
+            <map key='[region]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[region]' />
+            <map key='[robbery_rate]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[robbery_rate]' />
+            <map key='[source]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[source]' />
+            <map key='[state (tableau_rankings.csv)]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[state]' />
+            <map key='[state]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[state]' />
+            <map key='[state_name (tableau_rankings.csv)]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[state_name]' />
+            <map key='[state_name]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[state_name]' />
+            <map key='[three_strikes_type]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[three_strikes_type]' />
+            <map key='[treat_year]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[treat_year]' />
+            <map key='[treated_ever]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[treated_ever]' />
+            <map key='[unemployment_rate]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[unemployment_rate]' />
+            <map key='[violent_ex_rape_rate]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[violent_ex_rape_rate]' />
+            <map key='[violent_legacy_rate]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[violent_legacy_rate]' />
+            <map key='[violent_reported_rate]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[violent_reported_rate]' />
+            <map key='[window]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[window]' />
+            <map key='[year]' value='[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803].[year]' />
+            <map key='[years]' value='[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54].[years]' />
+          </cols>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[state]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>state</remote-alias>
+              <ordinal>0</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>state_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[state_name]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>state_name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[region]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>region</remote-alias>
+              <ordinal>2</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>analysis_set</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[analysis_set]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>analysis_set</remote-alias>
+              <ordinal>3</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_dc</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[is_dc]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>is_dc</remote-alias>
+              <ordinal>4</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>5</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>population</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[population]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>population</remote-alias>
+              <ordinal>6</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2195</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>source</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[source]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>source</remote-alias>
+              <ordinal>7</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>group_label</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[group_label]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>group_label</remote-alias>
+              <ordinal>8</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>treated_ever</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[treated_ever]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>treated_ever</remote-alias>
+              <ordinal>9</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>treat_year</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[treat_year]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>treat_year</remote-alias>
+              <ordinal>10</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cohort</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[cohort]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>cohort</remote-alias>
+              <ordinal>11</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>post</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[post]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>post</remote-alias>
+              <ordinal>12</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>event_time</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[event_time]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>event_time</remote-alias>
+              <ordinal>13</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>68</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>three_strikes_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[three_strikes_type]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>three_strikes_type</remote-alias>
+              <ordinal>14</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>murder_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[murder_rate]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>murder_rate</remote-alias>
+              <ordinal>15</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3092</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>robbery_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[robbery_rate]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>robbery_rate</remote-alias>
+              <ordinal>16</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3361</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>aggravated_assault_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[aggravated_assault_rate]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>aggravated_assault_rate</remote-alias>
+              <ordinal>17</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3361</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>violent_ex_rape_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[violent_ex_rape_rate]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>violent_ex_rape_rate</remote-alias>
+              <ordinal>18</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3271</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rape_rate_legacy</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[rape_rate_legacy]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>rape_rate_legacy</remote-alias>
+              <ordinal>19</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3008</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rape_rate_revised</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[rape_rate_revised]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>rape_rate_revised</remote-alias>
+              <ordinal>20</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1133</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>violent_legacy_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[violent_legacy_rate]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>violent_legacy_rate</remote-alias>
+              <ordinal>21</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3008</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>violent_reported_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[violent_reported_rate]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>violent_reported_rate</remote-alias>
+              <ordinal>22</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3361</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rape_definition_in_reported_total</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[rape_definition_in_reported_total]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>rape_definition_in_reported_total</remote-alias>
+              <ordinal>23</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>property_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[property_rate]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>property_rate</remote-alias>
+              <ordinal>24</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3361</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>prison_rate_vera</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[prison_rate_vera]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>prison_rate_vera</remote-alias>
+              <ordinal>25</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2446</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>unemployment_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[unemployment_rate]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>unemployment_rate</remote-alias>
+              <ordinal>26</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>112</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>income_per_capita</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[income_per_capita]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>income_per_capita</remote-alias>
+              <ordinal>27</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2403</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>flag_nibrs_2021_on</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[flag_nibrs_2021_on]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>flag_nibrs_2021_on</remote-alias>
+              <ordinal>28</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>flag_covid_2020_21</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[flag_covid_2020_21]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>flag_covid_2020_21</remote-alias>
+              <ordinal>29</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>flag_limited_data_2025</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[flag_limited_data_2025]</local-name>
+              <parent-name>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</parent-name>
+              <remote-alias>flag_limited_data_2025</remote-alias>
+              <ordinal>30</ordinal>
+              <family>tableau_panel.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[state (tableau_rankings.csv)]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>state</remote-alias>
+              <ordinal>31</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>mean_violent_reported_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[mean_violent_reported_rate]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>mean_violent_reported_rate</remote-alias>
+              <ordinal>32</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>102</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>mean_violent_ex_rape_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[mean_violent_ex_rape_rate]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>mean_violent_ex_rape_rate</remote-alias>
+              <ordinal>33</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>101</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>years</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[years]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>years</remote-alias>
+              <ordinal>34</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>window</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[window]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>window</remote-alias>
+              <ordinal>35</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_dc</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[is_dc (tableau_rankings.csv)]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>is_dc</remote-alias>
+              <ordinal>36</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rank_highest</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[rank_highest]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>rank_highest</remote-alias>
+              <ordinal>37</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rank_safest</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[rank_safest]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>rank_safest</remote-alias>
+              <ordinal>38</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>bucket</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[bucket]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>bucket</remote-alias>
+              <ordinal>39</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>state_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[state_name (tableau_rankings.csv)]</local-name>
+              <parent-name>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</parent-name>
+              <remote-alias>state_name</remote-alias>
+              <ordinal>40</ordinal>
+              <family>tableau_rankings.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='tableau_panel.csv' id='tableau_panel.csv_A7D151D575A64959A3A3943F8D059803'>
+            <properties context=''>
+              <relation connection='textscan.0g4y1ym04761tf119bz3p0r0ocqd' name='tableau_panel.csv' table='[tableau_panel#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='state' ordinal='0' />
+                  <column datatype='string' name='state_name' ordinal='1' />
+                  <column datatype='string' name='region' ordinal='2' />
+                  <column datatype='string' name='analysis_set' ordinal='3' />
+                  <column datatype='integer' name='is_dc' ordinal='4' />
+                  <column datatype='integer' name='year' ordinal='5' />
+                  <column datatype='integer' name='population' ordinal='6' />
+                  <column datatype='string' name='source' ordinal='7' />
+                  <column datatype='string' name='group_label' ordinal='8' />
+                  <column datatype='integer' name='treated_ever' ordinal='9' />
+                  <column datatype='real' name='treat_year' ordinal='10' />
+                  <column datatype='real' name='cohort' ordinal='11' />
+                  <column datatype='integer' name='post' ordinal='12' />
+                  <column datatype='real' name='event_time' ordinal='13' />
+                  <column datatype='string' name='three_strikes_type' ordinal='14' />
+                  <column datatype='real' name='murder_rate' ordinal='15' />
+                  <column datatype='real' name='robbery_rate' ordinal='16' />
+                  <column datatype='real' name='aggravated_assault_rate' ordinal='17' />
+                  <column datatype='real' name='violent_ex_rape_rate' ordinal='18' />
+                  <column datatype='real' name='rape_rate_legacy' ordinal='19' />
+                  <column datatype='real' name='rape_rate_revised' ordinal='20' />
+                  <column datatype='real' name='violent_legacy_rate' ordinal='21' />
+                  <column datatype='real' name='violent_reported_rate' ordinal='22' />
+                  <column datatype='string' name='rape_definition_in_reported_total' ordinal='23' />
+                  <column datatype='real' name='property_rate' ordinal='24' />
+                  <column datatype='real' name='prison_rate_vera' ordinal='25' />
+                  <column datatype='real' name='unemployment_rate' ordinal='26' />
+                  <column datatype='real' name='income_per_capita' ordinal='27' />
+                  <column datatype='integer' name='flag_nibrs_2021_on' ordinal='28' />
+                  <column datatype='integer' name='flag_covid_2020_21' ordinal='29' />
+                  <column datatype='integer' name='flag_limited_data_2025' ordinal='30' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='tableau_panel.csv_A7D151D575A64959A3A3943F8D059803' table='[Extract].[tableau_panel.csv_A7D151D575A64959A3A3943F8D059803]' type='table' />
+            </properties>
+          </object>
+          <object caption='tableau_rankings.csv' id='tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54'>
+            <properties context=''>
+              <relation connection='textscan.0g4y1ym04761tf119bz3p0r0ocqd' name='tableau_rankings.csv' table='[tableau_rankings#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='state' ordinal='0' />
+                  <column datatype='real' name='mean_violent_reported_rate' ordinal='1' />
+                  <column datatype='real' name='mean_violent_ex_rape_rate' ordinal='2' />
+                  <column datatype='integer' name='years' ordinal='3' />
+                  <column datatype='string' name='window' ordinal='4' />
+                  <column datatype='integer' name='is_dc' ordinal='5' />
+                  <column datatype='real' name='rank_highest' ordinal='6' />
+                  <column datatype='real' name='rank_safest' ordinal='7' />
+                  <column datatype='string' name='bucket' ordinal='8' />
+                  <column datatype='string' name='state_name' ordinal='9' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54' table='[Extract].[tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54]' type='table' />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[state]' />
+              <expression op='[state (tableau_rankings.csv)]' />
+            </expression>
+            <first-end-point object-id='tableau_panel.csv_A7D151D575A64959A3A3943F8D059803' />
+            <second-end-point object-id='tableau_rankings.csv_57FF812FF3E74896BF087A8ADC752B54' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+    <datasource caption='National trend' inline='true' name='federated.1extvyx1q7tp0a1a3myft1d783rn' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='tableau_national_trend' name='textscan.1fohytt0mxbtaz11ws03k1w2ifjt'>
+            <connection class='textscan' directory='/Users/folab/Desktop/dasc690-project-python-scripts/output/tableau' filename='tableau_national_trend.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1fohytt0mxbtaz11ws03k1w2ifjt' name='tableau_national_trend.csv' table='[tableau_national_trend#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='real' name='violent_reported_rate' ordinal='1' />
+            <column datatype='real' name='murder_rate' ordinal='2' />
+            <column datatype='real' name='robbery_rate' ordinal='3' />
+            <column datatype='real' name='aggravated_assault_rate' ordinal='4' />
+            <column datatype='real' name='property_rate' ordinal='5' />
+            <column datatype='real' name='violent_ex_rape_rate' ordinal='6' />
+            <column datatype='real' name='rape_rate_legacy' ordinal='7' />
+            <column datatype='real' name='rape_rate_revised' ordinal='8' />
+            <column datatype='real' name='dc_violent_reported_rate' ordinal='9' />
+            <column datatype='real' name='dc_violent_ex_rape_rate' ordinal='10' />
+            <column datatype='real' name='dc_murder_rate' ordinal='11' />
+            <column datatype='real' name='treated_states_mean_ex_rape' ordinal='12' />
+            <column datatype='real' name='comparison_states_mean_ex_rape' ordinal='13' />
+            <column datatype='string' name='event_label' ordinal='14' />
+            <column datatype='integer' name='in_enactment_window' ordinal='15' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>violent_reported_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[violent_reported_rate]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>violent_reported_rate</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>murder_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[murder_rate]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>murder_rate</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>robbery_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[robbery_rate]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>robbery_rate</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>aggravated_assault_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[aggravated_assault_rate]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>aggravated_assault_rate</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>property_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[property_rate]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>property_rate</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>violent_ex_rape_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[violent_ex_rape_rate]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>violent_ex_rape_rate</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rape_rate_legacy</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rape_rate_legacy]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>rape_rate_legacy</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rape_rate_revised</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[rape_rate_revised]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>rape_rate_revised</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dc_violent_reported_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[dc_violent_reported_rate]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>dc_violent_reported_rate</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dc_violent_ex_rape_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[dc_violent_ex_rape_rate]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>dc_violent_ex_rape_rate</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dc_murder_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[dc_murder_rate]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>dc_murder_rate</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>treated_states_mean_ex_rape</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[treated_states_mean_ex_rape]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>treated_states_mean_ex_rape</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>comparison_states_mean_ex_rape</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[comparison_states_mean_ex_rape]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>comparison_states_mean_ex_rape</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>event_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[event_label]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>event_label</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>in_enactment_window</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[in_enactment_window]</local-name>
+            <parent-name>[tableau_national_trend.csv]</parent-name>
+            <remote-alias>in_enactment_window</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_legacy:qk]&quot;' value='Original definition (throught 2016)' />
+          <alias key='&quot;[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_revised:qk]&quot;' value='Revised definition (from 2013)' />
+          <alias key='&quot;[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_ex_rape_rate:qk]&quot;' value='Violent crimes excluding rape' />
+          <alias key='&quot;[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_reported_rate:qk]&quot;' value='Violent crime as reported' />
+        </aliases>
+      </column>
+      <column caption='tableau_national_trend.csv' datatype='table' name='[__tableau_internal_object_id__].[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]' role='measure' type='quantitative' />
+      <column caption='Aggravated Assault Rate' datatype='real' name='[aggravated_assault_rate]' role='measure' type='quantitative' />
+      <column caption='Comparison States Mean Ex Rape' datatype='real' name='[comparison_states_mean_ex_rape]' role='measure' type='quantitative' />
+      <column caption='Dc Murder Rate' datatype='real' name='[dc_murder_rate]' role='measure' type='quantitative' />
+      <column caption='Dc Violent Ex Rape Rate' datatype='real' name='[dc_violent_ex_rape_rate]' role='measure' type='quantitative' />
+      <column caption='Dc Violent Reported Rate' datatype='real' name='[dc_violent_reported_rate]' role='measure' type='quantitative' />
+      <column caption='Event Label' datatype='string' name='[event_label]' role='dimension' type='nominal' />
+      <column caption='In Enactment Window' datatype='integer' name='[in_enactment_window]' role='measure' type='quantitative' />
+      <column caption='Murder Rate' datatype='real' name='[murder_rate]' role='measure' type='quantitative' />
+      <column caption='Property Rate' datatype='real' name='[property_rate]' role='measure' type='quantitative' />
+      <column caption='Rape Rate Legacy' datatype='real' name='[rape_rate_legacy]' role='measure' type='quantitative' />
+      <column caption='Rape Rate Revised' datatype='real' name='[rape_rate_revised]' role='measure' type='quantitative' />
+      <column caption='Robbery Rate' datatype='real' name='[robbery_rate]' role='measure' type='quantitative' />
+      <column caption='Treated States Mean Ex Rape' datatype='real' name='[treated_states_mean_ex_rape]' role='measure' type='quantitative' />
+      <column caption='Violent Ex Rape Rate' datatype='real' name='[violent_ex_rape_rate]' role='measure' type='quantitative' />
+      <column caption='Violent Reported Rate' datatype='real' name='[violent_reported_rate]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column-instance column='[rape_rate_legacy]' derivation='Sum' name='[sum:rape_rate_legacy:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[rape_rate_revised]' derivation='Sum' name='[sum:rape_rate_revised:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[violent_ex_rape_rate]' derivation='Sum' name='[sum:violent_ex_rape_rate:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[violent_reported_rate]' derivation='Sum' name='[sum:violent_reported_rate:qk]' pivot='key' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/6t/tz1hb17s42542ld_d42yk9d80000gn/T/tableau-temp/#TableauTemp_1xcxs440trhv6e0zy9g751ov7908.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/23/2026 06:37:07 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>0</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>violent_reported_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[violent_reported_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>violent_reported_rate</remote-alias>
+              <ordinal>1</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>murder_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[murder_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>murder_rate</remote-alias>
+              <ordinal>2</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>robbery_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[robbery_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>robbery_rate</remote-alias>
+              <ordinal>3</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>aggravated_assault_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[aggravated_assault_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>aggravated_assault_rate</remote-alias>
+              <ordinal>4</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>property_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[property_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>property_rate</remote-alias>
+              <ordinal>5</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>violent_ex_rape_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[violent_ex_rape_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>violent_ex_rape_rate</remote-alias>
+              <ordinal>6</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rape_rate_legacy</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[rape_rate_legacy]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>rape_rate_legacy</remote-alias>
+              <ordinal>7</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>58</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>rape_rate_revised</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[rape_rate_revised]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>rape_rate_revised</remote-alias>
+              <ordinal>8</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>dc_violent_reported_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[dc_violent_reported_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>dc_violent_reported_rate</remote-alias>
+              <ordinal>9</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>dc_violent_ex_rape_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[dc_violent_ex_rape_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>dc_violent_ex_rape_rate</remote-alias>
+              <ordinal>10</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>dc_murder_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[dc_murder_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>dc_murder_rate</remote-alias>
+              <ordinal>11</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>66</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>treated_states_mean_ex_rape</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[treated_states_mean_ex_rape]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>treated_states_mean_ex_rape</remote-alias>
+              <ordinal>12</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>48</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>comparison_states_mean_ex_rape</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[comparison_states_mean_ex_rape]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>comparison_states_mean_ex_rape</remote-alias>
+              <ordinal>13</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>48</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>event_label</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[event_label]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>event_label</remote-alias>
+              <ordinal>14</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>in_enactment_window</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[in_enactment_window]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>in_enactment_window</remote-alias>
+              <ordinal>15</ordinal>
+              <family>tableau_national_trend.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_reported_rate:qk]&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_revised:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_legacy:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_ex_rape_rate:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='tableau_national_trend.csv' id='tableau_national_trend.csv_CF033BB115F54C1D958AE611EFCB02B9'>
+            <properties context=''>
+              <relation connection='textscan.1fohytt0mxbtaz11ws03k1w2ifjt' name='tableau_national_trend.csv' table='[tableau_national_trend#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='year' ordinal='0' />
+                  <column datatype='real' name='violent_reported_rate' ordinal='1' />
+                  <column datatype='real' name='murder_rate' ordinal='2' />
+                  <column datatype='real' name='robbery_rate' ordinal='3' />
+                  <column datatype='real' name='aggravated_assault_rate' ordinal='4' />
+                  <column datatype='real' name='property_rate' ordinal='5' />
+                  <column datatype='real' name='violent_ex_rape_rate' ordinal='6' />
+                  <column datatype='real' name='rape_rate_legacy' ordinal='7' />
+                  <column datatype='real' name='rape_rate_revised' ordinal='8' />
+                  <column datatype='real' name='dc_violent_reported_rate' ordinal='9' />
+                  <column datatype='real' name='dc_violent_ex_rape_rate' ordinal='10' />
+                  <column datatype='real' name='dc_murder_rate' ordinal='11' />
+                  <column datatype='real' name='treated_states_mean_ex_rape' ordinal='12' />
+                  <column datatype='real' name='comparison_states_mean_ex_rape' ordinal='13' />
+                  <column datatype='string' name='event_label' ordinal='14' />
+                  <column datatype='integer' name='in_enactment_window' ordinal='15' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Event study' inline='true' name='federated.1bgtlly1izov84197ibgf10i7n87' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='tableau_event_study' name='textscan.0blu01400msqhw1473a891q5srun'>
+            <connection class='textscan' directory='/Users/folab/Desktop/dasc690-project-python-scripts/output/tableau' filename='tableau_event_study.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0blu01400msqhw1473a891q5srun' name='tableau_event_study.csv' table='[tableau_event_study#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='outcome' ordinal='0' />
+            <column datatype='string' name='outcome_label' ordinal='1' />
+            <column datatype='string' name='spec' ordinal='2' />
+            <column datatype='integer' name='k' ordinal='3' />
+            <column datatype='real' name='pct_diff' ordinal='4' />
+            <column datatype='real' name='se_pct' ordinal='5' />
+            <column datatype='real' name='ci_low' ordinal='6' />
+            <column datatype='real' name='ci_high' ordinal='7' />
+            <column datatype='integer' name='post_law' ordinal='8' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>outcome</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[outcome]</local-name>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias>outcome</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>outcome_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[outcome_label]</local-name>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias>outcome_label</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spec</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[spec]</local-name>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias>spec</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>k</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[k]</local-name>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias>k</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pct_diff</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[pct_diff]</local-name>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias>pct_diff</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>se_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[se_pct]</local-name>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias>se_pct</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ci_low</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ci_low]</local-name>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias>ci_low</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ci_high</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ci_high]</local-name>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias>ci_high</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>post_law</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[post_law]</local-name>
+            <parent-name>[tableau_event_study.csv]</parent-name>
+            <remote-alias>post_law</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='tableau_event_study.csv' datatype='table' name='[__tableau_internal_object_id__].[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]' role='measure' type='quantitative' />
+      <column caption='Ci High' datatype='real' name='[ci_high]' role='measure' type='quantitative' />
+      <column caption='Ci Low' datatype='real' name='[ci_low]' role='measure' type='quantitative' />
+      <column caption='K' datatype='integer' name='[k]' role='measure' type='quantitative' />
+      <column caption='Outcome' datatype='string' name='[outcome]' role='dimension' type='nominal' />
+      <column caption='Outcome Label' datatype='string' name='[outcome_label]' role='dimension' type='nominal' />
+      <column caption='Pct Diff' datatype='real' name='[pct_diff]' role='measure' type='quantitative' />
+      <column caption='Post Law' datatype='integer' name='[post_law]' role='measure' type='quantitative' />
+      <column caption='Se Pct' datatype='real' name='[se_pct]' role='measure' type='quantitative' />
+      <column caption='Spec' datatype='string' name='[spec]' role='dimension' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/6t/tz1hb17s42542ld_d42yk9d80000gn/T/tableau-temp/#TableauTemp_01azvic1k4gp0d0zzz1jk00kc0pe.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/23/2026 06:37:28 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>outcome</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[outcome]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>outcome</remote-alias>
+              <ordinal>0</ordinal>
+              <family>tableau_event_study.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>outcome_label</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[outcome_label]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>outcome_label</remote-alias>
+              <ordinal>1</ordinal>
+              <family>tableau_event_study.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>spec</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[spec]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>spec</remote-alias>
+              <ordinal>2</ordinal>
+              <family>tableau_event_study.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>k</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[k]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>k</remote-alias>
+              <ordinal>3</ordinal>
+              <family>tableau_event_study.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pct_diff</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[pct_diff]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pct_diff</remote-alias>
+              <ordinal>4</ordinal>
+              <family>tableau_event_study.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>541</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>se_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[se_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>se_pct</remote-alias>
+              <ordinal>5</ordinal>
+              <family>tableau_event_study.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>539</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ci_low</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ci_low]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ci_low</remote-alias>
+              <ordinal>6</ordinal>
+              <family>tableau_event_study.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>475</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ci_high</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ci_high]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ci_high</remote-alias>
+              <ordinal>7</ordinal>
+              <family>tableau_event_study.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>501</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>post_law</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[post_law]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>post_law</remote-alias>
+              <ordinal>8</ordinal>
+              <family>tableau_event_study.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_event_study.csv_04D8310318A64833B999BB746E7BA653]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='tableau_event_study.csv' id='tableau_event_study.csv_04D8310318A64833B999BB746E7BA653'>
+            <properties context=''>
+              <relation connection='textscan.0blu01400msqhw1473a891q5srun' name='tableau_event_study.csv' table='[tableau_event_study#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='outcome' ordinal='0' />
+                  <column datatype='string' name='outcome_label' ordinal='1' />
+                  <column datatype='string' name='spec' ordinal='2' />
+                  <column datatype='integer' name='k' ordinal='3' />
+                  <column datatype='real' name='pct_diff' ordinal='4' />
+                  <column datatype='real' name='se_pct' ordinal='5' />
+                  <column datatype='real' name='ci_low' ordinal='6' />
+                  <column datatype='real' name='ci_high' ordinal='7' />
+                  <column datatype='integer' name='post_law' ordinal='8' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Result table' inline='true' name='federated.1nubgky10wjtwn13m05yc05uphbt' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='tableau_results_table' name='textscan.1cfn6pi0mjczxt15zogq71bitnyz'>
+            <connection class='textscan' directory='/Users/folab/Desktop/dasc690-project-python-scripts/output/tableau' filename='tableau_results_table.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1cfn6pi0mjczxt15zogq71bitnyz' name='tableau_results_table.csv' table='[tableau_results_table#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='outcome_label' ordinal='0' />
+            <column datatype='string' name='spec' ordinal='1' />
+            <column datatype='real' name='pooled_pct' ordinal='2' />
+            <column datatype='real' name='pooled_se' ordinal='3' />
+            <column datatype='real' name='avg_k0_4_pct' ordinal='4' />
+            <column datatype='real' name='se_k0_4' ordinal='5' />
+            <column datatype='real' name='avg_k5_10_pct' ordinal='6' />
+            <column datatype='real' name='se_k5_10' ordinal='7' />
+            <column datatype='real' name='pretrend_p' ordinal='8' />
+            <column datatype='string' name='pretrend_check' ordinal='9' />
+            <column datatype='integer' name='n_obs' ordinal='10' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>outcome_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[outcome_label]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>outcome_label</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spec</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[spec]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>spec</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pooled_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[pooled_pct]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>pooled_pct</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pooled_se</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[pooled_se]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>pooled_se</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_k0_4_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_k0_4_pct]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>avg_k0_4_pct</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>se_k0_4</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[se_k0_4]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>se_k0_4</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_k5_10_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_k5_10_pct]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>avg_k5_10_pct</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>se_k5_10</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[se_k5_10]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>se_k5_10</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pretrend_p</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[pretrend_p]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>pretrend_p</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>pretrend_check</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[pretrend_check]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>pretrend_check</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>n_obs</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[n_obs]</local-name>
+            <parent-name>[tableau_results_table.csv]</parent-name>
+            <remote-alias>n_obs</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='tableau_results_table.csv' datatype='table' name='[__tableau_internal_object_id__].[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]' role='measure' type='quantitative' />
+      <column caption='Avg K0 4 Pct' datatype='real' name='[avg_k0_4_pct]' role='measure' type='quantitative' />
+      <column caption='Avg K5 10 Pct' datatype='real' name='[avg_k5_10_pct]' role='measure' type='quantitative' />
+      <column caption='N Obs' datatype='integer' name='[n_obs]' role='measure' type='quantitative' />
+      <column caption='Outcome Label' datatype='string' name='[outcome_label]' role='dimension' type='nominal' />
+      <column caption='Pooled Pct' datatype='real' name='[pooled_pct]' role='measure' type='quantitative' />
+      <column caption='Pooled Se' datatype='real' name='[pooled_se]' role='measure' type='quantitative' />
+      <column caption='Pretrend Check' datatype='string' name='[pretrend_check]' role='dimension' type='nominal' />
+      <column caption='Pretrend P' datatype='real' name='[pretrend_p]' role='measure' type='quantitative' />
+      <column caption='Se K0 4' datatype='real' name='[se_k0_4]' role='measure' type='quantitative' />
+      <column caption='Se K5 10' datatype='real' name='[se_k5_10]' role='measure' type='quantitative' />
+      <column caption='Spec' datatype='string' name='[spec]' role='dimension' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/6t/tz1hb17s42542ld_d42yk9d80000gn/T/tableau-temp/#TableauTemp_1b3lqv00ikebg712p4zgy1erx40q.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/23/2026 06:39:04 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>outcome_label</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[outcome_label]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>outcome_label</remote-alias>
+              <ordinal>0</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>spec</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[spec]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>spec</remote-alias>
+              <ordinal>1</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pooled_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[pooled_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pooled_pct</remote-alias>
+              <ordinal>2</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pooled_se</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[pooled_se]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pooled_se</remote-alias>
+              <ordinal>3</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_k0_4_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_k0_4_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_k0_4_pct</remote-alias>
+              <ordinal>4</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>26</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>se_k0_4</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[se_k0_4]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>se_k0_4</remote-alias>
+              <ordinal>5</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_k5_10_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_k5_10_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_k5_10_pct</remote-alias>
+              <ordinal>6</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>27</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>se_k5_10</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[se_k5_10]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>se_k5_10</remote-alias>
+              <ordinal>7</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pretrend_p</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[pretrend_p]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pretrend_p</remote-alias>
+              <ordinal>8</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>pretrend_check</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[pretrend_check]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>pretrend_check</remote-alias>
+              <ordinal>9</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>n_obs</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[n_obs]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>n_obs</remote-alias>
+              <ordinal>10</ordinal>
+              <family>tableau_results_table.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='tableau_results_table.csv' id='tableau_results_table.csv_E45FDB3D914140C09EC8EFE5DFFF8367'>
+            <properties context=''>
+              <relation connection='textscan.1cfn6pi0mjczxt15zogq71bitnyz' name='tableau_results_table.csv' table='[tableau_results_table#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='outcome_label' ordinal='0' />
+                  <column datatype='string' name='spec' ordinal='1' />
+                  <column datatype='real' name='pooled_pct' ordinal='2' />
+                  <column datatype='real' name='pooled_se' ordinal='3' />
+                  <column datatype='real' name='avg_k0_4_pct' ordinal='4' />
+                  <column datatype='real' name='se_k0_4' ordinal='5' />
+                  <column datatype='real' name='avg_k5_10_pct' ordinal='6' />
+                  <column datatype='real' name='se_k5_10' ordinal='7' />
+                  <column datatype='real' name='pretrend_p' ordinal='8' />
+                  <column datatype='string' name='pretrend_check' ordinal='9' />
+                  <column datatype='integer' name='n_obs' ordinal='10' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='National trend'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='16'>The violent crime decline began before most three-strike laws and reached every states.</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='National trend' name='federated.1extvyx1q7tp0a1a3myft1d783rn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1extvyx1q7tp0a1a3myft1d783rn'>
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[violent_ex_rape_rate]' derivation='Sum' name='[sum:violent_ex_rape_rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[violent_reported_rate]' derivation='Sum' name='[sum:violent_reported_rate:qk]' pivot='key' type='quantitative' />
+            <column caption='Violent Ex Rape Rate' datatype='real' name='[violent_ex_rape_rate]' role='measure' type='quantitative' />
+            <column caption='Violent Reported Rate' datatype='real' name='[violent_reported_rate]' role='measure' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_ex_rape_rate:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <format attr='display' class='0' field='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_ex_rape_rate:qk]' scope='rows' value='false' />
+            <encoding attr='space' class='0' field='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' field-type='quantitative' max='2026' min='1960' range-type='fixed' scope='cols' type='space' />
+            <format attr='title' class='0' field='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_reported_rate:qk]' scope='rows' value='Violent crimes per 100,000 residents.' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='line-visibility' id='refline0' value='on' />
+            <format attr='line-pattern-only' id='refline0' value='dashed' />
+            <format attr='fill-above' id='refline1' value='#00000000' />
+            <format attr='fill-below' id='refline1' value='#00000000' />
+            <format attr='line-visibility' id='refline1' value='on' />
+            <format attr='line-pattern-only' id='refline1' value='dotted' />
+            <format attr='stroke-size' id='refline1' value='5' />
+            <format attr='stroke-color' id='refline1' value='#5012214b' />
+          </style-rule>
+          <style-rule element='refband'>
+            <format attr='fill-color' id='refline4' value='#a2a4a4' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[:Measure Names]' />
+            </encodings>
+            <reference-line axis-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' enable-instant-analytics='true' formula='constant' id='refline0' label='1991 Peak' label-type='custom' scope='per-table' value='1991' value-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' z-order='1' />
+            <reference-line axis-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' enable-instant-analytics='true' formula='constant' id='refline1' label='2013 FBI rape definition change' label-type='custom' scope='per-table' value='2013' value-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' z-order='2' />
+            <reference-line axis-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' enable-instant-analytics='true' formula='constant' id='refline4' label-type='automatic' paired-id='refline5' scope='per-table' symmetric='false' value='1993' value-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' z-order='4' />
+            <reference-line axis-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' enable-instant-analytics='true' formula='constant' id='refline5' label='Three- strike law enactment (1993 to 1995)' label-type='custom' paired-id='refline4' scope='per-table' symmetric='false' value='1995' value-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' z-order='4' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-line-pattern' value='solid' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_reported_rate:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-line-pattern' value='solid' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_ex_rape_rate:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-line-pattern' value='solid' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_reported_rate:qk] + [federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:violent_ex_rape_rate:qk])</rows>
+        <cols>[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]</cols>
+      </table>
+      <simple-id uuid='{F2A22B67-8FBF-4CDC-AC58-F8820F007DCD}' />
+    </worksheet>
+    <worksheet name='Rape definition break.'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='18'>The 2013 definition change added about 10 per 100,000 to reported violent crimes, which was masked by the decline.</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='National trend' name='federated.1extvyx1q7tp0a1a3myft1d783rn' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1extvyx1q7tp0a1a3myft1d783rn'>
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column caption='Rape Rate Legacy' datatype='real' name='[rape_rate_legacy]' role='measure' type='quantitative' />
+            <column caption='Rape Rate Revised' datatype='real' name='[rape_rate_revised]' role='measure' type='quantitative' />
+            <column-instance column='[rape_rate_legacy]' derivation='Sum' name='[sum:rape_rate_legacy:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[rape_rate_revised]' derivation='Sum' name='[sum:rape_rate_revised:qk]' pivot='key' type='quantitative' />
+            <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_revised:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <encoding attr='space' class='0' field='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' field-type='quantitative' max='2020' min='2005' range-type='fixed' scope='cols' type='space' />
+            <format attr='title' class='0' field='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_legacy:qk]' scope='rows' value='Rapes per 100,000 resident.' />
+            <format attr='title' class='0' field='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_revised:qk]' scope='rows' value='' />
+            <format attr='display' class='0' field='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_revised:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='fill-above' id='refline0' value='#00000000' />
+            <format attr='fill-below' id='refline0' value='#00000000' />
+            <format attr='stroke-size' id='refline0' value='3' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[:Measure Names]' />
+            </encodings>
+            <reference-line axis-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' enable-instant-analytics='true' formula='constant' id='refline0' label='2013 definition change' label-type='custom' scope='per-table' value='2013' value-column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]' z-order='1' />
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_legacy:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_revised:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1extvyx1q7tp0a1a3myft1d783rn].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_legacy:qk] + [federated.1extvyx1q7tp0a1a3myft1d783rn].[sum:rape_rate_revised:qk])</rows>
+        <cols>[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]</cols>
+      </table>
+      <simple-id uuid='{149808F1-06D2-4D2A-8896-42760B4BD6E0}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='93'>
+    <window class='worksheet' name='National trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1extvyx1q7tp0a1a3myft1d783rn].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]</field>
+          </color-one-way>
+        </highlight>
+        <floating-toolbar-visibility value='1' />
+      </viewpoint>
+      <simple-id uuid='{DF7D113E-3EE7-4960-BDDE-DDA4971B0487}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Rape definition break.'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.1extvyx1q7tp0a1a3myft1d783rn].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1extvyx1q7tp0a1a3myft1d783rn].[none:year:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{34D5E352-38E3-4C4C-9002-288F196B2407}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='National trend' width='192'>
+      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
+      HRQT9Y4ilMYAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Rape definition break.' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAMDklEQVR4nO3dy3PaVhsG8EdCkhEXB2yDbVoCpO6imTpd9B/o/9xFF+0im6YznaaZiWf6
+      JZk4YDsBczHGRjIgIZ1vQazYhXREG3DQeX4zHnxNTiY8Phe9vFKEEAJEklLvegBEd0kDACEE
+      LMua6weFEBgMBkgkEgsZGNEyKGGWQEII/PHHH6hUKuj3+yiXy/A8D7ZtI5lMLmOcRAuhhfmm
+      o6MjdLtdaJoGIQS+/PJLaJoGVVWhaaH+CKLPUqhnb7lcxr1796BpGt69e8cnPUVGqCXQLNf7
+      hnQ6/anHRLQ0PAUiqTEAJDUGgKTGAJDUGACSGgNAUmMASGqhA3B9uYDFoxQloQLg+z5++eUX
+      OI6Dx48fL3hIRMsTqqbh7du3MAwDr1+/hqZpcBwHqqrC932Mx+NFj5FoYUKXQgwGA5imGTyy
+      FIKiIPQewDTNW49EUcBTIJIaA0BSYwBIagwASY0BIKkxACQ1BoCkxgCQ1EIFQAiBw8NDXF5e
+      4sWLFyyIo8gIVQvU6XTQaDRQKpUwHA4hhIDv+6wFopUXKgCJRALr6+uoVqtIpVIAgFgsxsZY
+      tPLYF4ikxk0wSY0BIKkxACQ1BoCkxgCQ1BgAkhoDQFJjAEhqczXGui6BIIqKuRpjHR0d4dmz
+      ZwwBRcZcjbFs20YmkwkCwGI4WnWhAnD//n3kcjlomoZWqxXcLZLFcLTqWAxHUuMpEEmNASCp
+      MQAkNQaApMYAkNQYAJIaA0BSYwBIaqECYNs2Xr58iXa7jVevXrExFkVGqDoG0zTRbDahKAqa
+      zSb29vbYGIsiIVQALMvCxsYGFEVBJpOBEIKNsSgSWAtEUuMmmKTGAJDUGACSGgNAUmMASGoM
+      AEmNASCpMQAktdA3yfM8L3gkiopQdQxXV1f4888/USgUYFkWvvvuu0WPi2gpQgXAMAyk02mc
+      n58jHo9jNBohFouxGI5WXqgAOI6De/fuoVgsol6vY21tjY2xKBJYDEdS4ykQSY0BIKkxACQ1
+      BoCkxgCQ1BgAkhoDQFJjAEhqczXGGo/HODw8XPSYiJZmrsZY8XgcnU4HlUqFjbEoEuZqjBWP
+      x2GaJnzfZ2MsigTWApHUuAkmqTEAJDUGgKTGAJDUGACSGgNAUmMASGoMAElt7sZYvu8vekxE
+      SxMqAFdXV3jy5Am63S6ePHnCu0RSZMzVGMuyLNy/fx8A4Hke3M4ZHMeFYsahGMZCB0q0CHM1
+      xspkMuh2u8FdIge//gq/04E/GEA4LoDbM4OiG1BME6oZh2qa7983oZhxqHHzxufiN75mQtF1
+      KIqyiH8v0S0LK4YTQgCuC38wmARkMJw8Dgfwr9+//trwbx9PhUmBYuiTkMRvBCaZhF4swqiU
+      EWNRHv0LK1ENKoSAcN0PAXkfIN+y4B4fw6kdwe/3oabTMMol6JUyjHIFsY0sZxL6RysRgFCE
+      gGdZcKo1uLUanGoNXrcLxYzDKJVglMvQK2Vo+TwUlae/NBGdAHyEPxjAOTqCW63BqdUwbrag
+      aFqwdNLLZehfFKDEYnc9VLoDkQ/ALMJx4Jy8fT9TVOHW6wAAvVAIZgqjWOTJlgSkDMAswvPg
+      1uvBTOGenEC4Y2jb+UkoymUY5RJU07zrodInxAD8AyEExs1msKdwjo4ghkPEslkYlQr0cgn6
+      F18gls1yX7GiGIA5CSHgnZ9/mCnevYN33gOEgJpIQNvOQ9vefv+Wh5bLQdH1ux42fQQD8KkI
+      Af/qCuNmC26zifH1W7sDjF0ouo5YLgf9Zji2tydLKh7V3plQAbBtG2/fvkU+n8fZ2Rn29vYY
+      gDkJ18W41f4QjGYLbqsJcXUFKCpiG9nbM8f2NmKZDK9jLNhcjbEAIB6Pw3VdKIrCxljzUBQo
+      23no23no2L/9NSHgdc+DcIye/gmv1Ya4uAAgoKZSk0Dkc1BzOWj5ydIKPLr9z0LNAJeXlzg+
+      PkYymUS/38f+/uQ/kDPA4gkh4Nv2jZljMntMllZjKGsGtO0daLs70Hd3oe3uQstt8bpGSNwD
+      rDh/NJqEonEKt9HAuHGKcbsN+B7UZBLa7i703Z1JMHZ2EctyWXUTAxBVQsC3r+CeNm6EozE5
+      sQIQy2beh2M3mD3UREK6DTkDIKHJUW4P40YD49MG3MYpxo0GfNsG1Bi0XO7GkmoH2s4O1Ihe
+      FWcA6BbheRi327eXVM1TCMeBYhjQdiaBiMp+gwGg0Kb3Gw2MW20omoa1h98g/mgfRqWyUlfF
+      GQD6z/zBAKO//ofB8wM4tSq0jQ3E9/cRf7QPbXPzs95XMAD0aQmBcecMw4MDDJ8fwDvvQq9U
+      YD7ax9o333x2xYQMAC2U8H04b6oYHhxg9NdfAJTParnEANBSfVguPYdTrUHbvNvlUugA+L4P
+      RVEghICqqgwA/XefwXIpdDHcwcEB1tfX0Ww28cMPPwBgKQR9WnexXAoVgIuLC3Q6HQgh0O/3
+      8e2330JRFNi2jWQy+ckHRQQAYjiC+/Ilhs8PMHrzBmo2EyyXYpubn+TvCBUAy7LQbreRy+Vw
+      fn6OYrHIJRAt1z8sl4y9Pajp9L+qceImmFbSzeWS8+YNfMsCAKiJBGK53KSc4/otn4OSSMwM
+      CANA0XH9qrx2Z1LO0W7De//o2zYATCpkc7kgJAwAyUMIeLYN70ZAGACS2upULREtAANAUmMA
+      SGoMAEntowE4OzvjvcAo8mYGoNFooN/vBz1/bNvGixcvcHFxgWq1utQBEi3SVGMsIQR+++03
+      mKaJUqkEAEgkEnAcB8fHx1AU5dYtU9kYi1bZVAAURUEymUQqlYIQAoqioNFoYG1tDel0OiiK
+      i8ViUFUVmhaquRzRZ2nmszeXy+Hw8DD4uFAoTL3P/QFFwcw9gOM4OD095V3hKfKmAnB5eYlO
+      p4OvvvoK6gq1tyD6N6ae4evr6yiVSkH3Z6IomwqAZVlQVRWmaXIGoMibeoanUimcnZ3h4OCA
+      R5wUeTN/xW9ubuLhw4c84qTImxkA13VxcnLCo06KvI+WQnz99de8kQJF3sxXhAkhgqvA1yHw
+      fT9oiHXdIIuvCKNVNzUD9Ho9/PTTT/jxxx9vFcP9/vvv6Pf7ePz48bLHSLQwU7vcVCoFx3Fg
+      GEawCR6Px8jlcmi1WtA0DY7jQFVVFsPRypsKQK/XQyKRgGVZGI/H0HU9KHwrFosoFAowDCPo
+      EcqTIlplU8/ezc1N1Go1pFIp6LoOYDIrpFKpyQ/wCU8RMrUHODs7Q6lUCm6ITRRlM0+Ber0e
+      2u02tra2kM1mZ/4gT4EoCqbWM6PRCE+fPoWiKMErwoiiaioAjuNgPB7D8zwWw1HkzQxAsViE
+      ZVkshaDIm/oVv7GxgX6/D9u2EVvhGyAThTE1AwyHQ7x+/Rqe5wXlD0RRNXUKdN3uxPM86Lr+
+      0YI4ngJRFEz9elcUBT///DOePn0a7AFs28bz58/RarXw7Nkz7g0oMmZe1n3w4AEajcaHb3p/
+      9TeZTGJtbQ0AgiUSa4Folc0MwHA4xPHxcfCbvt/vI51Oo9frwTRNNsaiyJj57LVtG5lMJvh4
+      a2sLW1tbt76HyyCKgplHPNlsFolEgo1wKfJmBmBjYwOmaeLBgwfLHg/RUs0MQL1ex2AwgOd5
+      yx4P0VLNDMBwOMTJycmyx0K0dDMDkEgkggthRFE2MwCnp6dIpVI4Pj5e9niIlmpmAAqFAhRF
+      webm5rLHQ7RUMwOgqipc14VhGMseD9FSTQVgNBrh8PAQmUwmKId2XRfVahWu66Jery99kESL
+      MnUl2LZt+L6PwWAQfM73fQyHQ7x69QqmaQb1P6wFolU380Xxf1ev11Gv15HJZNDr9fD9998D
+      AMuhaeWFCsC1656h1z1CGQBadXOVct5slksUBXy9I0mNASCpMQAkNQaApMYAkNQYAJIaA0BS
+      YwBIaqEuhA2HQ9RqNaTTaXQ6HTx69GjR4yJailABiMfjMAwDjuPAsqzgtcIshqNVFyoAg8EA
+      o9EI2WwWuVwuKJNmYyxadXMVw93EYjiKAm6CSWoMAEmNASCpMQAkNQaApMYAkNQYAJIaA0BS
+      CxUAIQTOz8/heR6Ojo4WPSaipQlVxzAajdBsNtFoNBCLxSCE4E3yKBJCBUAIgW63i3w+j8vL
+      S7iuC13XWQtEK+//ksDxqh5iLn4AAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
